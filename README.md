@@ -1,1 +1,3 @@
-# como-comprar-chiliz-chz
+[**Cómo comprar Chiliz (CHZ)**](https://topcryptoguide.com/como-comprar-chiliz-chz/)
+
+Este artículo suele explicar **cómo comprar el token Chiliz (CHZ)**, la criptomoneda asociada a la plataforma de fan tokens deportivos que permite a los aficionados interactuar y obtener beneficios con sus equipos favoritos. Para adquirir CHZ normalmente debes **crear una cuenta en un exchange que lo liste** (como Binance, Bybit o KuCoin), **depositar fondos** mediante tarjeta, transferencia u otra cripto y luego comprar CHZ seleccionando el par de mercado apropiado. También existen plataformas que permiten **comprar CHZ directamente con tarjeta de crédito/débito** o stablecoins como USDT antes de intercambiarlos por el token. Muchos recomiendan **almacenar los tokens en un wallet seguro** tras la compra para proteger tus claves privadas. :contentReference[oaicite:0]{index=0}
